@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BloodBoss, asistente para desarrollar videojuegos.">
+  <title>BloodBoss | Asistente de desarrollo de videojuegos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="BloodBoss, inicio">
+        <span class="brand-mark">B</span>
+        <span>Blood<span>Boss</span></span>
+      </a>
+
+      <nav class="top-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#herramientas">Herramientas</a>
+      </nav>
+
+      <div class="profile-area">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-label">Asistente disponible</span>
+        <button class="avatar" type="button" aria-label="Abrir perfil">JD</button>
+      </div>
+    </header>
+
+    <main class="workspace" id="inicio">
+      <aside class="sidebar" aria-label="Panel de herramientas">
+        <div class="sidebar-heading">
+          <p class="eyebrow">TU ESPACIO DE DESARROLLO</p>
+          <h2>¿Qué vamos a crear hoy?</h2>
+          <p class="sidebar-copy">Elige un área para empezar a trabajar en tu videojuego.</p>
+        </div>
+
+        <div class="side-group" id="herramientas">
+          <p class="group-label">ÁREAS DE TRABAJO</p>
+          <a class="side-link selected" href="#chat"><span class="side-icon">&lt;/&gt;</span> Programación</a>
+          <a class="side-link" href="#chat"><span class="side-icon">✦</span> Diseño de mecánicas</a>
+          <a class="side-link" href="#chat"><span class="side-icon">◈</span> Motores de videojuegos</a>
+          <a class="side-link" href="#chat"><span class="side-icon">⚙</span> Optimización y errores</a>
+        </div>
+
+        <div class="side-group">
+          <p class="group-label">MOTORES</p>
+          <div class="engine-list">
+            <span class="engine-tag">Unity</span>
+            <span class="engine-tag">Unreal Engine</span>
+            <span class="engine-tag">Godot</span>
+            <span class="engine-tag">GameMaker</span>
+          </div>
+        </div>
+
+        <div class="sidebar-tip">
+          <span class="tip-icon">✧</span>
+          <div>
+            <strong>Un consejo</strong>
+            <p>Describe qué quieres lograr y qué motor estás utilizando. Así podremos encontrar una solución más precisa.</p>
+          </div>
+        </div>
+      </aside>
+
+      <section class="chat-panel" id="chat" aria-label="Conversación con BloodBoss">
+        <div class="chat-header">
+          <div class="assistant-identity">
+            <div class="assistant-symbol">B</div>
+            <div>
+              <h1>BloodBoss AI</h1>
+              <p><span class="status-dot"></span> En línea · Asistente de videojuegos</p>
+            </div>
+          </div>
+          <button class="more-button" type="button" aria-label="Más opciones">•••</button>
+        </div>
+
+        <div class="conversation">
+          <div class="welcome-block">
+            <div class="welcome-emblem">✦</div>
+            <p class="eyebrow">TU COMPAÑERO DE DESARROLLO</p>
+            <h2>Tu próximo videojuego<br><span>comienza aquí.</span></h2>
+            <p class="welcome-description">Desde la primera idea hasta la última línea de código, estoy aquí para ayudarte a construirlo.</p>
+          </div>
+
+          <div class="message-row">
+            <div class="message-avatar">B</div>
+            <div class="message-content">
+              <div class="message-meta"><strong>BloodBoss</strong><span>Ahora</span></div>
+              <div class="assistant-message">
+                ¡Hola! Soy BloodBoss, tu asistente para desarrollar videojuegos.<br><br>
+                Puedo ayudarte con código, mecánicas, motores, errores y optimización. ¿Qué tienes en mente?
+              </div>
+            </div>
+          </div>
+
+          <div class="suggestions">
+            <p>PUEDES EMPEZAR POR</p>
+            <div class="suggestion-grid">
+              <button class="suggestion" type="button"><span>⌘</span><span><strong>Crear una mecánica</strong><small>Da vida a una idea de juego</small></span><b>↗</b></button>
+              <button class="suggestion" type="button"><span>&lt;/&gt;</span><span><strong>Explicar código</strong><small>Entiende cómo funciona</small></span><b>↗</b></button>
+              <button class="suggestion" type="button"><span>⚒</span><span><strong>Elegir un motor</strong><small>Encuentra el adecuado</small></span><b>↗</b></button>
+              <button class="suggestion" type="button"><span>⌕</span><span><strong>Solucionar un error</strong><small>Revisa un problema técnico</small></span><b>↗</b></button>
+            </div>
+          </div>
+        </div>
+
+        <form class="composer" action="#" method="get">
+          <label class="sr-only" for="prompt">Escribe tu mensaje para BloodBoss</label>
+          <textarea id="prompt" name="prompt" rows="1" placeholder="Pregúntame algo o cuéntame tu idea..."></textarea>
+          <div class="composer-footer">
+            <div class="composer-tools">
+              <button type="button" aria-label="Adjuntar archivo">＋</button>
+              <span>También puedes compartir código o describir un error.</span>
+            </div>
+            <button class="send-button" type="submit" aria-label="Enviar mensaje">↑</button>
+          </div>
+        </form>
+        <p class="disclaimer">BloodBoss puede cometer errores. Verifica el código antes de integrarlo en tu proyecto.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
